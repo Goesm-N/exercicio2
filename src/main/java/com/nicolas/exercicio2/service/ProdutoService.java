@@ -1,7 +1,7 @@
 package com.nicolas.exercicio2.service;
 
 
-import com.nicolas.exercicio2.moldes.Produto;
+import com.nicolas.exercicio2.entity.Produto;
 import com.nicolas.exercicio2.repository.ProdutoRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

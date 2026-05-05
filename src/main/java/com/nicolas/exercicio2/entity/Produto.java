@@ -1,4 +1,4 @@
-package com.nicolas.exercicio2.moldes;
+package com.nicolas.exercicio2.entity;
 
 import jakarta.persistence.*;
 import java.math.BigDecimal;

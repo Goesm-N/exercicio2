@@ -1,6 +1,6 @@
 package com.nicolas.exercicio2.controller;
 
-import com.nicolas.exercicio2.moldes.Produto;
+import com.nicolas.exercicio2.entity.Produto;
 import com.nicolas.exercicio2.service.ProdutoService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
